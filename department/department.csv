@@ -1,0 +1,11 @@
+"employee_id","employee_name","gender","age","department","job_title","salary","bonus","experience_years","employment_status"
+1,"Ram Oli","Male",25,"IT","Software Developer",45000.00,5000.00,2,"Active"
+2,"Sita Rana","Female",28,"HR","HR Manager",60000.00,NULL,5,"Active"
+3,"Hari KC","Male",NULL,"Finance","Accountant",55000.00,6000.00,NULL,"Active"
+4,"Gita Oli","Female",26,NULL,"Marketing Executive",40000.00,4000.00,3,"Active"
+5,"Bikash Rana","Male",35,"IT",NULL,80000.00,10000.00,10,"Active"
+6,"Anita KC","Female",30,"Sales","Sales Executive",NULL,5000.00,4,"Active"
+7,"Ramesh Oli","Male",29,"Finance","Financial Analyst",65000.00,NULL,6,"Active"
+8,"Mina Rana","Female",24,"IT","Junior Developer",35000.00,3000.00,NULL,NULL
+9,"Suman KC","Male",40,"HR","HR Director",95000.00,15000.00,15,"Active"
+10,"Puja Oli","Female",NULL,"Marketing",NULL,50000.00,NULL,4,"Inactive"
