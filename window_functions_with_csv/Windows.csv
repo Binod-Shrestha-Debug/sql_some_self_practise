@@ -1,0 +1,11 @@
+"employeeid","firstname","department","gender","salary","experience","repeated"
+5,"Hari","Marketing","Male",40000,1,40000
+2,"Sita","HR","Female",45000,2,85000
+9,"Ramesh","Marketing","Male",48000,2,133000
+6,"Anita","HR","Female",50000,3,183000
+4,"Gita","Finance","Female",55000,4,238000
+1,"Ram","IT","Male",60000,3,298000
+8,"Priya","Finance","Female",65000,6,363000
+3,"Shyam","IT","Male",75000,5,438000
+10,"Sunita","IT","Female",85000,6,523000
+7,"Amit","IT","Male",90000,7,613000
